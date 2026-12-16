@@ -49,8 +49,8 @@ Run each analysis notebook in its own kernel, with the repository directory as t
 **Reproducibility note:** The saved Q1 outputs were produced with parental education code 7 retained as a separate category, whereas the current cleaning notebook recodes it as missing. To reproduce that earlier Q1 coding, restore code 7 using `fedu_dk` and `medu_dk` immediately after loading the cleaned CSV in Q1. Exact reproduction of the saved results should be verified with the original data.
 
 ## Outputs
-The notebooks present regression estimates, statistical tests, model comparisons, and visualizations to support the interpretation of the three research questions.
 
+The notebooks present regression estimates, statistical tests, model comparisons, and visualizations to support the interpretation of the three research questions.
 ## Group members
 
 - Jia Zongqi
