@@ -49,8 +49,7 @@ Run each analysis notebook in its own kernel, with the repository directory as t
 **Reproducibility note:** The saved Q1 outputs were produced with parental education code 7 retained as a separate category, whereas the current cleaning notebook recodes it as missing. To reproduce that earlier Q1 coding, restore code 7 using `fedu_dk` and `medu_dk` immediately after loading the cleaned CSV in Q1. Exact reproduction of the saved results should be verified with the original data.
 
 ## Outputs
-
-The notebooks display regression estimates, statistical tests and visualizations. Q3-1 exports `q31_results.csv` and `q31_model_fit.csv` to the working directory and displays its plots directly in the notebook. Q2 also saves selected probability plots and heatmaps as PNG files.
+The notebooks present regression estimates, statistical tests, model comparisons, and visualizations to support the interpretation of the three research questions.
 
 ## Group members
 
